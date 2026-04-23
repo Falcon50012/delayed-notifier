@@ -1,0 +1,36 @@
+# VCS
+.git
+.gitignore
+
+# Env
+.env
+.env.*
+
+# Docs
+*.md
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temp / cache
+tmp/
+.cache/
+
+# Build artifacts
+bin/
+build/
+dist/
+*.out
+*.exe
+
+# Go tests
+*_test.go
+*.test
+coverage.out

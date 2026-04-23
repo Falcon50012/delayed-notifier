@@ -1,0 +1,35 @@
+# ENV
+.env
+.env.*
+!.env.example
+
+# BINARIES
+*.exe
+*.out
+*.test
+bin/
+build/
+dist/
+
+# GO
+coverage.out
+.cache/
+
+# TEMP
+tmp/
+*.tmp
+
+# LOGS
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# EDITOR TEMP FILES
+*~
+*.swp
+*.swo
